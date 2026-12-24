@@ -130,7 +130,7 @@ There are a few examples in the [lib](lib/) directory.
 *
 ```
 
-[BF2.TEC](lib/bf/bf2.tes) - Brainf*ck interpreter
+[BF2.TEC](lib/bf/bf2.tec) - Brainf*ck interpreter, adapted from the one listed at the end of [this page](https://www.goodmath.org/blog/2010/11/30/the-glorious-horror-of-teco/). The "disassembled and commented" _(sic)_ source is [here](lib/bf/bf2.tes).
 
 ```
 >run $teco
