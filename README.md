@@ -130,7 +130,7 @@ There are a few examples in the [lib](lib/) directory.
 *
 ```
 
-[BF2.TEC](lib/bf/bf2.tes) - Brainf*ck interpreter [TODO: link to original]
+[BF2.TEC](lib/bf/bf2.tes) - Brainf*ck interpreter
 
 ```
 >run $teco
