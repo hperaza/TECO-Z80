@@ -2,7 +2,7 @@
 
 [TECO](https://en.wikipedia.org/wiki/TECO_(text_editor)) is an old character-oriented text editor and a (very obfuscated) programming lenguage.
 
-TECO stands for *__T__ext __E__ditor and __CO__rrector* (originally *__T__ape __E__ditor and __CO__rrector*), and was originally developed at MIT around 1963 by Daniel Lee Murphy for the PDP-1 machine, and later ported to the PDP-6, PDP-8, PDP-10 and PDP-11.
+TECO stands for **T**ext **E**ditor and **CO**rrector (originally **T**ape **E**ditor and **CO**rrector), and was originally developed at MIT around 1963 by Daniel Lee Murphy for the PDP-1 machine, and later ported to the PDP-6, PDP-8, PDP-10 and PDP-11.
 
 This is a port of TECO-11 to the Z80 CPU, targetting both the CP/M and RSX180/RSX280 OSes.
 
